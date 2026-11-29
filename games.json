@@ -152,13 +152,14 @@
       "banner": "assets/old-maw-banner.png",
       "bannerAlt": "Old Maw logo over a dark dungeon corridor leading to a glowing chest, with the tagline Take the relic, get out alive",
       "status": "Live · Free to play",
-      "hook": "A <strong>daily dungeon crawler</strong>: one lantern, one relic, and one way down.",
-      "body": "Descend into a dark maze with a single lantern. Everyone gets the same dungeon, hero and relic each day, so the whole world plays the same run. Grab the relic, then get back to the ladder before the dungeon collapses.",
+      "hook": "How deep can you go?",
+      "body": "A pixel-art dungeon crawler where every floor goes deeper: steal the relic, outrun the collapse, and drop into the dark again.",
       "points": [
-        "A <strong>new maze every day</strong>, the same for every player",
-        "<strong>Grab the relic</strong>, then outrun the collapse back to the ladder",
-        "<strong>One try</strong>, no accounts and no rerolls",
-        "A harder <strong>Gauntlet bonus dungeon every Sunday</strong>, with rarer relics"
+        "Pick one of <strong>four heroes</strong> in a turn-based, first-person descent",
+        "Take the relic, then <strong>race the falling floor</strong> to the rope",
+        "Gold between floors, <strong>gear carries down</strong>, and every fifth floor twists the rules",
+        "<strong>Daily Descent:</strong> one shared maze and one attempt a day, with Day 1 on 1 December",
+        "The <strong>Sunday Gauntlet</strong>: a longer, meaner dungeon holding the rarest relics"
       ],
       "facts": [
         [
@@ -166,12 +167,12 @@
           "Web"
         ],
         [
-          "Launched",
-          "1 December 2026"
+          "Modes",
+          "Endless, Daily Descent and Gauntlet"
         ],
         [
-          "New dungeon",
-          "Daily"
+          "Progression",
+          "Relics and hero proficiency"
         ],
         [
           "Price",
