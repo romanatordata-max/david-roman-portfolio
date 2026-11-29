@@ -1,13 +1,13 @@
 {
   "site": {
     "title": "David Designs Games",
-    "description": "Browser games by David Roman: Order Up!, a free daily cooking puzzle, Tirada, a roulette roguelite, and Old Maw, a daily dungeon crawler.",
+    "description": "Browser games by David Roman: Order Up!, a free daily cooking puzzle, Tirada, a roulette roguelite, and Old Maw, a pixel-art dungeon crawler.",
     "heading": {
       "lead": "David",
       "accent": "Designs",
       "tail": "Games"
     },
-    "intro": "I design and build <strong>browser games</strong> you can play in seconds, with no download. Three are out now: a <strong>free daily puzzle</strong>, a <strong>roulette roguelite</strong> that is in alpha, and a <strong>daily dungeon crawler</strong>.",
+    "intro": "I design and build <strong>browser games</strong> you can play in seconds, with no download. Three are out now: a <strong>free daily puzzle</strong>, a <strong>roulette roguelite</strong> that is in alpha, and a <strong>pixel-art dungeon crawler</strong>.",
     "licensing": {
       "title": "License our games",
       "intro": "Looking for a <strong>daily puzzle</strong> or a <strong>browser game</strong> for your website? All three games can be licensed for use on other sites, so your visitors get something new to play without you building it from scratch.",
