@@ -1,16 +1,16 @@
 {
   "site": {
     "title": "David Designs Games",
-    "description": "Browser games by David Roman: Order Up!, a free daily cooking puzzle, Tirada, a roulette roguelite, and Old Maw, a pixel-art dungeon crawler.",
+    "description": "Browser games by David Roman: Order Up!, a free daily cooking puzzle, Tirada, a roulette roguelite, Old Maw, a pixel-art dungeon crawler, and Just the One, a house party survival game.",
     "heading": {
       "lead": "David",
       "accent": "Designs",
       "tail": "Games"
     },
-    "intro": "I design and build <strong>browser games</strong> you can play in seconds, with no download. Three are out now: a <strong>free daily puzzle</strong>, a <strong>roulette roguelite</strong> that is in alpha, and a <strong>pixel-art dungeon crawler</strong>.",
+    "intro": "I design and build <strong>browser games</strong> you can play in seconds, with no download. Four are out now: a <strong>free daily puzzle</strong>, a <strong>roulette roguelite</strong> that is in alpha, a <strong>pixel-art dungeon crawler</strong> and a <strong>swipe-to-decide house party game</strong>.",
     "licensing": {
       "title": "License our games",
-      "intro": "Looking for a <strong>daily puzzle</strong> or a <strong>browser game</strong> for your website? All three games can be licensed for use on other sites, so your visitors get something new to play without you building it from scratch.",
+      "intro": "Looking for a <strong>daily puzzle</strong> or a <strong>browser game</strong> for your website? All four games can be licensed for use on other sites, so your visitors get something new to play without you building it from scratch.",
       "closing": "To talk about licensing, terms or a custom version, get in touch.",
       "buttonLabel": "Email David",
       "email": "daviddmroman@gmail.com",
@@ -19,7 +19,7 @@
     "footer": {
       "linkedin": "https://www.linkedin.com/in/david-roman-93840115a",
       "name": "David Roman",
-      "note": "All three games run in the browser."
+      "note": "All four games run in the browser."
     }
   },
   "games": [
@@ -190,6 +190,65 @@
           "Retro and pixel-art gaming sites",
           "Daily-puzzle and casual game portals",
           "Tabletop and D&D blogs, as a daily warm-up game"
+        ]
+      }
+    },
+    {
+      "id": "just-the-one",
+      "name": "Just the One",
+      "dark": true,
+      "cardBg": "#1d1219",
+      "panelBg": "#2a1b25",
+      "artBg": "#120b10",
+      "accent": "#ff7fab",
+      "accentText": "#ff9bbd",
+      "accentSoft": "rgba(255, 127, 171, 0.14)",
+      "glow": "255, 127, 171",
+      "button": {
+        "background": "#ff7fab",
+        "text": "#1b1622"
+      },
+      "banner": "assets/just-the-one-banner.png",
+      "bannerAlt": "Just the One logo on a dark beer coaster beside a fan of game cards: a phone showing a text that says hey, a potted fern, a cat with a halo and a grinning man holding a shot, with the line You said you'd be home by eleven",
+      "status": "Live · Free to play",
+      "hook": "A <strong>house party survival game</strong>: swipe left or right and see how late you can last.",
+      "body": "It’s 9 PM at Dana’s and you said you’d be home by eleven. Every card is a decision, from Kyle’s shots to the text you shouldn’t send. Keep <strong>sobriety, coolness, anxiety and dignity</strong> away from both ends, because either end finishes your night, and the meters drift on their own.",
+      "points": [
+        "<strong>Swipe to decide</strong>, Reigns-style, across five stages of the night from 9 PM to dawn",
+        "<strong>A new party every night</strong>: one shared daily run, plus free play",
+        "Choices come back in <strong>follow-up stories</strong>, from Gerald the fern to Kyle, your shot buddy",
+        "Every night ends in a <strong>shareable obituary</strong> from The Morning After",
+        "December brings <strong>Dana’s Christmas party</strong>, and once in a long while the cat starts talking"
+      ],
+      "facts": [
+        [
+          "Platform",
+          "Web"
+        ],
+        [
+          "Launched",
+          "2 December 2026"
+        ],
+        [
+          "Modes",
+          "Daily party and free play"
+        ],
+        [
+          "Price",
+          "Free"
+        ]
+      ],
+      "cta": {
+        "label": "Play Just the One →",
+        "url": "https://just-the-one.vercel.app"
+      },
+      "suits": {
+        "title": "<strong>Just the One</strong> suits",
+        "items": [
+          "Lifestyle, humour and nightlife sites",
+          "Daily-game portals and casual game collections",
+          "Student, flatshare and young-professional communities",
+          "Seasonal and party-planning sites, with a Christmas edition built in"
         ]
       }
     }
