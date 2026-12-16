@@ -71,12 +71,12 @@ h2.section {
   display: flex;
   flex-direction: column;
   min-width: 0;
-  box-shadow: 0 0 0 4px rgba(var(--glow), 0.12), 0 0 36px rgba(var(--glow), 0.32), 0 12px 32px rgba(29, 24, 32, 0.08);
+  box-shadow: 0 12px 32px rgba(29, 24, 32, 0.08);
 }
 .card.dark {
   background: var(--card-bg);
   color: var(--cream-muted);
-  box-shadow: 0 0 0 4px rgba(var(--glow), 0.12), 0 0 36px rgba(var(--glow), 0.35), 0 16px 40px rgba(15, 4, 38, 0.5);
+  box-shadow: 0 16px 40px rgba(15, 4, 38, 0.35);
 }
 .card.dark .body { background: var(--panel-bg); }
 .card.dark strong { color: var(--cream); }
@@ -100,8 +100,6 @@ h2.section {
   align-self: flex-start;
   font-size: 0.8rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
   color: var(--accent-text);
   background: var(--accent-soft);
   border-radius: 999px;
@@ -134,7 +132,7 @@ h2.section {
   border-top: 1px solid var(--line);
   font-size: 0.95rem;
 }
-.facts dt { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700; }
+.facts dt { color: var(--muted); font-size: 0.875rem; font-weight: 500; }
 .facts dd { margin: 2px 0 0; color: var(--ink); font-weight: 700; }
 
 .actions { margin-top: auto; padding-top: 8px; display: flex; flex-wrap: wrap; gap: 12px; }
@@ -146,7 +144,6 @@ h2.section {
   border-radius: 12px;
   background: var(--btn-bg);
   color: var(--btn-text);
-  box-shadow: 0 6px 16px -6px rgba(var(--glow), 0.6);
 }
 .btn:hover { filter: brightness(1.07); }
 
@@ -197,7 +194,7 @@ def card(game):
         f"--card-bg:{game.get('cardBg', '#0f0426')};--panel-bg:{game.get('panelBg', '#1a1030')};"
         f"--art-bg:{game.get('artBg', '#0f0426')};"
         f"--accent:{game['accent']};--accent-text:{game['accentText']};"
-        f"--accent-soft:{game['accentSoft']};--glow:{game['glow']};"
+        f"--accent-soft:{game['accentSoft']};"
         f"--btn-bg:{game['button']['background']};--btn-text:{game['button']['text']};"
     )
     points = "\n".join(f"          <li>{p}</li>" for p in game["points"])

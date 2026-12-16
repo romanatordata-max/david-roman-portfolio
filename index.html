@@ -68,12 +68,12 @@ h2.section {
   display: flex;
   flex-direction: column;
   min-width: 0;
-  box-shadow: 0 0 0 4px rgba(var(--glow), 0.12), 0 0 36px rgba(var(--glow), 0.32), 0 12px 32px rgba(29, 24, 32, 0.08);
+  box-shadow: 0 12px 32px rgba(29, 24, 32, 0.08);
 }
 .card.dark {
   background: var(--card-bg);
   color: var(--cream-muted);
-  box-shadow: 0 0 0 4px rgba(var(--glow), 0.12), 0 0 36px rgba(var(--glow), 0.35), 0 16px 40px rgba(15, 4, 38, 0.5);
+  box-shadow: 0 16px 40px rgba(15, 4, 38, 0.35);
 }
 .card.dark .body { background: var(--panel-bg); }
 .card.dark strong { color: var(--cream); }
@@ -97,8 +97,6 @@ h2.section {
   align-self: flex-start;
   font-size: 0.8rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
   color: var(--accent-text);
   background: var(--accent-soft);
   border-radius: 999px;
@@ -131,7 +129,7 @@ h2.section {
   border-top: 1px solid var(--line);
   font-size: 0.95rem;
 }
-.facts dt { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700; }
+.facts dt { color: var(--muted); font-size: 0.875rem; font-weight: 500; }
 .facts dd { margin: 2px 0 0; color: var(--ink); font-weight: 700; }
 
 .actions { margin-top: auto; padding-top: 8px; display: flex; flex-wrap: wrap; gap: 12px; }
@@ -143,7 +141,6 @@ h2.section {
   border-radius: 12px;
   background: var(--btn-bg);
   color: var(--btn-text);
-  box-shadow: 0 6px 16px -6px rgba(var(--glow), 0.6);
 }
 .btn:hover { filter: brightness(1.07); }
 
@@ -191,7 +188,7 @@ footer a { color: var(--ink); font-weight: 700; }
 
   <section class="games" aria-label="Games">
 
-    <article class="card" data-game="order" style="--card-bg:#0f0426;--panel-bg:#1a1030;--art-bg:#0f0426;--accent:#e8452c;--accent-text:#c23924;--accent-soft:#fde8e2;--glow:232, 69, 44;--btn-bg:#d74028;--btn-text:#ffffff;">
+    <article class="card" data-game="order" style="--card-bg:#0f0426;--panel-bg:#1a1030;--art-bg:#0f0426;--accent:#e8452c;--accent-text:#c23924;--accent-soft:#fde8e2;--btn-bg:#d74028;--btn-text:#ffffff;">
       <figure class="art">
         <img src="assets/order-up-banner.png" alt="Order Up! logo with Chef Cara the carrot holding a spoon, and four dish icons">
       </figure>
@@ -218,7 +215,7 @@ footer a { color: var(--ink); font-weight: 700; }
       </div>
     </article>
 
-    <article class="card dark" data-game="tirada" style="--card-bg:#0f0426;--panel-bg:#1a1030;--art-bg:#0f0426;--accent:#d9a52e;--accent-text:#ffd467;--accent-soft:rgba(217, 165, 46, 0.14);--glow:217, 165, 46;--btn-bg:#ffd467;--btn-text:#0f0426;">
+    <article class="card dark" data-game="tirada" style="--card-bg:#0f0426;--panel-bg:#1a1030;--art-bg:#0f0426;--accent:#d9a52e;--accent-text:#ffd467;--accent-soft:rgba(217, 165, 46, 0.14);--btn-bg:#ffd467;--btn-text:#0f0426;">
       <figure class="art">
         <img src="assets/tirada-banner.png" alt="Tirada logo: a purple badge with gold lettering and a spinning roulette wheel">
       </figure>
@@ -245,7 +242,7 @@ footer a { color: var(--ink); font-weight: 700; }
       </div>
     </article>
 
-    <article class="card dark" data-game="old-maw" style="--card-bg:#100d0a;--panel-bg:#1a1612;--art-bg:#0a0806;--accent:#f0a33a;--accent-text:#f0a33a;--accent-soft:rgba(240, 163, 58, 0.14);--glow:240, 163, 58;--btn-bg:#f0a33a;--btn-text:#120c06;">
+    <article class="card dark" data-game="old-maw" style="--card-bg:#100d0a;--panel-bg:#1a1612;--art-bg:#0a0806;--accent:#f0a33a;--accent-text:#f0a33a;--accent-soft:rgba(240, 163, 58, 0.14);--btn-bg:#f0a33a;--btn-text:#120c06;">
       <figure class="art">
         <img src="assets/old-maw-banner.png" alt="Old Maw logo over a dark dungeon corridor leading to a glowing chest, with the tagline Take the relic, get out alive">
       </figure>
@@ -273,7 +270,7 @@ footer a { color: var(--ink); font-weight: 700; }
       </div>
     </article>
 
-    <article class="card dark" data-game="just-the-one" style="--card-bg:#1d1219;--panel-bg:#2a1b25;--art-bg:#120b10;--accent:#ff7fab;--accent-text:#ff9bbd;--accent-soft:rgba(255, 127, 171, 0.14);--glow:255, 127, 171;--btn-bg:#ff7fab;--btn-text:#1b1622;">
+    <article class="card dark" data-game="just-the-one" style="--card-bg:#1d1219;--panel-bg:#2a1b25;--art-bg:#120b10;--accent:#ff7fab;--accent-text:#ff9bbd;--accent-soft:rgba(255, 127, 171, 0.14);--btn-bg:#ff7fab;--btn-text:#1b1622;">
       <figure class="art">
         <img src="assets/just-the-one-banner.png" alt="Just the One logo on a dark beer coaster beside a fan of game cards: a phone showing a text that says hey, a potted fern, a cat with a halo and a grinning man holding a shot, with the line You said you&#x27;d be home by eleven">
       </figure>

@@ -30,7 +30,6 @@
       "accent": "#e8452c",
       "accentText": "#c23924",
       "accentSoft": "#fde8e2",
-      "glow": "232, 69, 44",
       "button": {
         "background": "#d74028",
         "text": "#ffffff"
@@ -86,7 +85,6 @@
       "accent": "#d9a52e",
       "accentText": "#ffd467",
       "accentSoft": "rgba(217, 165, 46, 0.14)",
-      "glow": "217, 165, 46",
       "button": {
         "background": "#ffd467",
         "text": "#0f0426"
@@ -144,7 +142,6 @@
       "accent": "#f0a33a",
       "accentText": "#f0a33a",
       "accentSoft": "rgba(240, 163, 58, 0.14)",
-      "glow": "240, 163, 58",
       "button": {
         "background": "#f0a33a",
         "text": "#120c06"
@@ -203,7 +200,6 @@
       "accent": "#ff7fab",
       "accentText": "#ff9bbd",
       "accentSoft": "rgba(255, 127, 171, 0.14)",
-      "glow": "255, 127, 171",
       "button": {
         "background": "#ff7fab",
         "text": "#1b1622"
