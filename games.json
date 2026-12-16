@@ -28,11 +28,11 @@
       "name": "Order Up!",
       "dark": false,
       "accent": "#e8452c",
-      "accentText": "#e8452c",
+      "accentText": "#c23924",
       "accentSoft": "#fde8e2",
       "glow": "232, 69, 44",
       "button": {
-        "background": "#e8452c",
+        "background": "#d74028",
         "text": "#ffffff"
       },
       "banner": "assets/order-up-banner.png",
