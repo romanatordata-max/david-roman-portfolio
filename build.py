@@ -69,6 +69,7 @@ h2.section {
   .card:last-child:nth-child(odd) .body > * { margin-bottom: 14px; }
   .card:last-child:nth-child(odd) .points { display: block; }
   .card:last-child:nth-child(odd) :is(.points li, .facts, .actions) { break-inside: avoid; margin-bottom: 8px; }
+  .card:last-child:nth-child(odd) ul { break-inside: avoid; }
   .card:last-child:nth-child(odd) .status { display: inline-block; }
 }
 

@@ -7,7 +7,7 @@
       "accent": "Designs",
       "tail": "Games"
     },
-    "intro": "I design and build browser games you can play in seconds, with no download. Five are playable now: a free daily puzzle, a roulette roguelite that is in alpha, a pixel-art dungeon crawler, a swipe-to-decide house party game and a driving game that is being tested.",
+    "intro": "I design and build browser games you can play in seconds, with no download. Five are playable now: a free daily puzzle, a roulette roguelite that is in alpha, a pixel-art dungeon crawler, a swipe-to-decide house party game and a one-thumb driving game.",
     "licensing": {
       "title": "License our games",
       "intro": "Looking for a daily puzzle or a browser game for your website? Order Up!, Tirada, Old Maw and Just the One can be licensed for use on other sites, so your visitors get something new to play without you building it from scratch.",
@@ -264,15 +264,13 @@
       },
       "banner": "assets/non-player-commuter-banner.jpg",
       "bannerAlt": "Non-Player Commuter logo, a battered blue road sign with a yellow NPC triangle, beside a road bridge where a beige estate drives between a red sports car and the police car chasing it",
-      "status": "In testing · Playable now",
+      "status": "Live · Free to play",
       "hook": "A <strong>one-thumb driving game</strong>: you’re only trying to get to work, but there’s a police chase on.",
-      "body": "You’re the background character in somebody else’s action game. Jason and Lucia are on the run, the police are right behind them, and you’re in the beige estate in the middle. Slide your thumb to steer, let go to brake, and see how far you get before your car is written off.",
+      "body": "You’re a background character in someone else’s action game, and your car is a beige estate. Slide your thumb to steer, lift it to brake, and see how far you get. The road is different every time.",
       "points": [
-        "Squeeze past traffic for cash, and spend it on repairs and perks at petrol stations",
-        "The road is built fresh every run, through farmland, woods, villages, moors and seaside, with weather and nightfall",
-        "Radio dares that get harder, and pay more, as you win them",
-        "Nine cars to collect, from a learner car to a tank, each with its own MOT certificate",
-        "Every crash ends up on the front page of the local paper"
+        "Squeeze past traffic for cash to spend on repairs and perks",
+        "Nine cars to collect, from a learner car to a tank",
+        "Crash, and you make the front page of the local paper"
       ],
       "facts": [
         [
@@ -280,12 +278,12 @@
           "Web"
         ],
         [
-          "Stage",
-          "In testing"
+          "Launched",
+          "29 December 2026"
         ],
         [
           "Made for",
-          "Phones, held upright"
+          "Phones"
         ],
         [
           "Price",
