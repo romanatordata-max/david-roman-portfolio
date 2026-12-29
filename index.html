@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>David Designs Games</title>
-<meta name="description" content="Browser games by David Roman: Order Up!, a free daily cooking puzzle, Tirada, a roulette roguelite, Old Maw, a pixel-art dungeon crawler, and Just the One, a house party survival game.">
+<meta name="description" content="Browser games by David Roman: Order Up!, a free daily cooking puzzle, Tirada, a roulette roguelite, Old Maw, a pixel-art dungeon crawler, Just the One, a house party survival game, and Non-Player Commuter, a one-thumb driving game.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -58,7 +58,16 @@ h2.section {
 }
 
 .games { display: grid; gap: 28px; margin-top: 44px; grid-template-columns: 1fr; }
-@media (min-width: 820px) { .games { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 820px) {
+  .games { grid-template-columns: 1fr 1fr; }
+  /* an odd one out at the end fills the row, with its words in two columns */
+  .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .card:last-child:nth-child(odd) .body { display: block; columns: 2; column-gap: 44px; }
+  .card:last-child:nth-child(odd) .body > * { margin-bottom: 14px; }
+  .card:last-child:nth-child(odd) .points { display: block; }
+  .card:last-child:nth-child(odd) :is(.points li, .facts, .actions) { break-inside: avoid; margin-bottom: 8px; }
+  .card:last-child:nth-child(odd) .status { display: inline-block; }
+}
 
 .card {
   background: var(--surface);
@@ -183,7 +192,7 @@ footer a { color: var(--ink); font-weight: 700; }
 <main>
   <header>
     <h1>David <span class="accent">Designs</span> Games</h1>
-    <p>I design and build browser games you can play in seconds, with no download. Four are out now: a free daily puzzle, a roulette roguelite that is in alpha, a pixel-art dungeon crawler and a swipe-to-decide house party game.</p>
+    <p>I design and build browser games you can play in seconds, with no download. Five are playable now: a free daily puzzle, a roulette roguelite that is in alpha, a pixel-art dungeon crawler, a swipe-to-decide house party game and a driving game that is being tested.</p>
   </header>
 
   <section class="games" aria-label="Games">
@@ -298,11 +307,39 @@ footer a { color: var(--ink); font-weight: 700; }
       </div>
     </article>
 
+    <article class="card dark" data-game="non-player-commuter" style="--card-bg:#0b2f5c;--panel-bg:#0d3a70;--art-bg:#08244a;--accent:#ffd21f;--accent-text:#ffd21f;--accent-soft:rgba(255, 210, 31, 0.14);--btn-bg:#ffd21f;--btn-text:#14181c;">
+      <figure class="art">
+        <img src="assets/non-player-commuter-banner.jpg" alt="Non-Player Commuter logo, a battered blue road sign with a yellow NPC triangle, beside a road bridge where a beige estate drives between a red sports car and the police car chasing it">
+      </figure>
+      <div class="body">
+        <span class="status">In testing · Playable now</span>
+        <h2>Non-Player Commuter</h2>
+        <p class="hook">A <strong>one-thumb driving game</strong>: you’re only trying to get to work, but there’s a police chase on.</p>
+        <p>You’re the background character in somebody else’s action game. Jason and Lucia are on the run, the police are right behind them, and you’re in the beige estate in the middle. Slide your thumb to steer, let go to brake, and see how far you get before your car is written off.</p>
+        <ul class="points">
+          <li>Squeeze past traffic for cash, and spend it on repairs and perks at petrol stations</li>
+          <li>The road is built fresh every run, through farmland, woods, villages, moors and seaside, with weather and nightfall</li>
+          <li>Radio dares that get harder, and pay more, as you win them</li>
+          <li>Nine cars to collect, from a learner car to a tank, each with its own MOT certificate</li>
+          <li>Every crash ends up on the front page of the local paper</li>
+        </ul>
+        <dl class="facts">
+          <div><dt>Platform</dt><dd>Web</dd></div>
+          <div><dt>Stage</dt><dd>In testing</dd></div>
+          <div><dt>Made for</dt><dd>Phones, held upright</dd></div>
+          <div><dt>Price</dt><dd>Free</dd></div>
+        </dl>
+        <div class="actions">
+          <a class="btn" href="https://non-player-commuter.vercel.app">Play the game →</a>
+        </div>
+      </div>
+    </article>
+
   </section>
 
   <section class="work" aria-labelledby="work-title">
     <h2 class="section" id="work-title">License our games</h2>
-    <p>Looking for a daily puzzle or a browser game for your website? All four games can be licensed for use on other sites, so your visitors get something new to play without you building it from scratch.</p>
+    <p>Looking for a daily puzzle or a browser game for your website? Order Up!, Tirada, Old Maw and Just the One can be licensed for use on other sites, so your visitors get something new to play without you building it from scratch.</p>
     <div class="fit">
       <div class="fit-card" style="--accent:#e8452c;">
         <h3>Order Up! suits</h3>
@@ -350,7 +387,7 @@ footer a { color: var(--ink); font-weight: 700; }
 
   <footer>
     <span>Portfolio by <a href="https://www.linkedin.com/in/david-roman-93840115a">David Roman</a></span>
-    <span>All four games run in the browser.</span>
+    <span>All five games run in the browser.</span>
   </footer>
 </main>
 </body>

@@ -61,7 +61,16 @@ h2.section {
 }
 
 .games { display: grid; gap: 28px; margin-top: 44px; grid-template-columns: 1fr; }
-@media (min-width: 820px) { .games { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 820px) {
+  .games { grid-template-columns: 1fr 1fr; }
+  /* an odd one out at the end fills the row, with its words in two columns */
+  .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .card:last-child:nth-child(odd) .body { display: block; columns: 2; column-gap: 44px; }
+  .card:last-child:nth-child(odd) .body > * { margin-bottom: 14px; }
+  .card:last-child:nth-child(odd) .points { display: block; }
+  .card:last-child:nth-child(odd) :is(.points li, .facts, .actions) { break-inside: avoid; margin-bottom: 8px; }
+  .card:last-child:nth-child(odd) .status { display: inline-block; }
+}
 
 .card {
   background: var(--surface);
@@ -241,7 +250,7 @@ def build():
     lic = site["licensing"]
     foot = site["footer"]
     cards = "\n".join(card(g) for g in data["games"])
-    fits = "".join(fit_card(g) for g in data["games"])
+    fits = "".join(fit_card(g) for g in data["games"] if "suits" in g)  # no "suits": shown, but not for licensing
     subject = html.escape(lic["emailSubject"]).replace(" ", "%20")
 
     return f"""<!DOCTYPE html>

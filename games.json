@@ -1,16 +1,16 @@
 {
   "site": {
     "title": "David Designs Games",
-    "description": "Browser games by David Roman: Order Up!, a free daily cooking puzzle, Tirada, a roulette roguelite, Old Maw, a pixel-art dungeon crawler, and Just the One, a house party survival game.",
+    "description": "Browser games by David Roman: Order Up!, a free daily cooking puzzle, Tirada, a roulette roguelite, Old Maw, a pixel-art dungeon crawler, Just the One, a house party survival game, and Non-Player Commuter, a one-thumb driving game.",
     "heading": {
       "lead": "David",
       "accent": "Designs",
       "tail": "Games"
     },
-    "intro": "I design and build browser games you can play in seconds, with no download. Four are out now: a free daily puzzle, a roulette roguelite that is in alpha, a pixel-art dungeon crawler and a swipe-to-decide house party game.",
+    "intro": "I design and build browser games you can play in seconds, with no download. Five are playable now: a free daily puzzle, a roulette roguelite that is in alpha, a pixel-art dungeon crawler, a swipe-to-decide house party game and a driving game that is being tested.",
     "licensing": {
       "title": "License our games",
-      "intro": "Looking for a daily puzzle or a browser game for your website? All four games can be licensed for use on other sites, so your visitors get something new to play without you building it from scratch.",
+      "intro": "Looking for a daily puzzle or a browser game for your website? Order Up!, Tirada, Old Maw and Just the One can be licensed for use on other sites, so your visitors get something new to play without you building it from scratch.",
       "closing": "To talk about licensing, terms or a custom version, get in touch.",
       "buttonLabel": "Email David",
       "email": "daviddmroman@gmail.com",
@@ -19,7 +19,7 @@
     "footer": {
       "linkedin": "https://www.linkedin.com/in/david-roman-93840115a",
       "name": "David Roman",
-      "note": "All four games run in the browser."
+      "note": "All five games run in the browser."
     }
   },
   "games": [
@@ -246,6 +246,55 @@
           "Student, flatshare and young-professional communities",
           "Seasonal and party-planning sites, with a Christmas edition built in"
         ]
+      }
+    },
+    {
+      "id": "non-player-commuter",
+      "name": "Non-Player Commuter",
+      "dark": true,
+      "cardBg": "#0b2f5c",
+      "panelBg": "#0d3a70",
+      "artBg": "#08244a",
+      "accent": "#ffd21f",
+      "accentText": "#ffd21f",
+      "accentSoft": "rgba(255, 210, 31, 0.14)",
+      "button": {
+        "background": "#ffd21f",
+        "text": "#14181c"
+      },
+      "banner": "assets/non-player-commuter-banner.jpg",
+      "bannerAlt": "Non-Player Commuter logo, a battered blue road sign with a yellow NPC triangle, beside a road bridge where a beige estate drives between a red sports car and the police car chasing it",
+      "status": "In testing · Playable now",
+      "hook": "A <strong>one-thumb driving game</strong>: you’re only trying to get to work, but there’s a police chase on.",
+      "body": "You’re the background character in somebody else’s action game. Jason and Lucia are on the run, the police are right behind them, and you’re in the beige estate in the middle. Slide your thumb to steer, let go to brake, and see how far you get before your car is written off.",
+      "points": [
+        "Squeeze past traffic for cash, and spend it on repairs and perks at petrol stations",
+        "The road is built fresh every run, through farmland, woods, villages, moors and seaside, with weather and nightfall",
+        "Radio dares that get harder, and pay more, as you win them",
+        "Nine cars to collect, from a learner car to a tank, each with its own MOT certificate",
+        "Every crash ends up on the front page of the local paper"
+      ],
+      "facts": [
+        [
+          "Platform",
+          "Web"
+        ],
+        [
+          "Stage",
+          "In testing"
+        ],
+        [
+          "Made for",
+          "Phones, held upright"
+        ],
+        [
+          "Price",
+          "Free"
+        ]
+      ],
+      "cta": {
+        "label": "Play the game →",
+        "url": "https://non-player-commuter.vercel.app"
       }
     }
   ]
